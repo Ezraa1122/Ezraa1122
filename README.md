@@ -21,7 +21,7 @@ I am a student who loves digging into how things work "under the hood." My journ
 ### Tech Stack & Skills
 
 - **Languages:** ![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Shell Script](https://img.shields.io/badge/Shell_Script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
-- **AI/ML:** ![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=flat&logo=openai&logoColor=white) ![GitHub Models](https://img.shields.io/badge/GitHub_Models-181717.svg?style=flat&logo=github&logoColor=white)
+- **AI/ML:** ![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=flat&logo=openai&logoColor=white) 
 - **Tools:** ![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=flat&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 ---
@@ -32,5 +32,3 @@ I am a student who loves digging into how things work "under the hood." My journ
 
 ---
 
-### Let's Connect!
-[![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=flat&logo=github&logoColor=white)](https://github.com/Ezraa1122)
